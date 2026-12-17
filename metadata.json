@@ -1,0 +1,6 @@
+{
+  "name": "PulseTube",
+  "description": "YouTube video and MP3 downloader with background downloads, media player, equalizer, and subtitles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
